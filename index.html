@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hola Mundo</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    min-height:100vh; display:flex; flex-direction:column; overflow-x:hidden;
+    background:radial-gradient(circle at 50% 45%, #fffdf0, #fff3b0);
+    color:#7a5c1e; font-family:"Trebuchet MS", "Segoe UI", sans-serif;
+  }
+  main { flex:1; display:grid; place-items:center; padding:24px; position:relative; }
+  h1 {
+    font-family:Pacifico, "Segoe Script", cursive; font-weight:400;
+    font-size:clamp(3.5rem, 12vw, 8.5rem); line-height:1.5; text-align:center;
+    text-shadow:4px 4px 0 #ffe27a; position:relative;
+  }
+  .burbuja { position:absolute; border-radius:50%; animation:flotar 6s ease-in-out infinite alternate; }
+  .a { width:170px; height:170px; background:#ffd9c7; top:12%; left:10%; }
+  .b { width:110px; height:110px; background:#ffe98f; top:18%; right:14%; animation-delay:-2s; }
+  .c { width:140px; height:140px; background:#d9f2d0; bottom:10%; right:22%; animation-delay:-4s; }
+  .d { width:70px; height:70px; background:#d6ecff; bottom:18%; left:22%; animation-delay:-1s; }
+  @keyframes flotar { to { transform:translateY(-28px); } }
+  @media (prefers-reduced-motion:reduce) { .burbuja { animation:none; } }
+  footer { text-align:center; padding:22px; background:#ffe98f; font-weight:bold; }
+</style>
+</head>
+<body>
+  <main>
+    <span class="burbuja a"></span><span class="burbuja b"></span>
+    <span class="burbuja c"></span><span class="burbuja d"></span>
+    <h1>¡Hola, Mundo!</h1>
+  </main>
+  <footer>Práctica de DevOps, ITLA</footer>
+</body>
+</html>
